@@ -1,0 +1,189 @@
+/* CSS Document */
+
+body{
+	background:url(img/grid.jpg) repeat-y top left #AAC2CF;
+	margin:0;
+	padding:0;
+	color:#333;
+	font-family:Arial, Helvetica, sans-serif;
+}
+
+#header{
+	margin:0;
+	margin-bottom:-25px;
+	height:100px;
+	width:750px;
+}
+
+a{
+	color:#C00;
+	text-decoration:none;
+}	
+
+a:hover{
+	border-bottom:1px dashed #C00;
+}	
+
+blockquote{
+	font: 14px Georgia, "Times New Roman", Times, serif;
+	font-weight:bold;
+	margin-left:160px;
+	line-height:20px;
+	width:60%;
+	padding-left:6px;
+	border-left:6px solid #C00;
+}
+
+.title,.slogan,.menu{
+	font-family:"Arial Black", Arial, Helvetica, sans-serif;
+	font-size:40px;
+	color:#C00;
+	text-align:right;
+	margin:0 58px 0 0;
+	padding-top:10px;
+}
+
+.slogan{
+	font-size:16px;
+	margin-top:-10px;
+}
+
+.border{
+	border-bottom:1px dashed #333;
+}
+
+#blog img.left{
+	float:left;
+	padding:0 15px 5px 0;
+}
+
+#blog img.right{
+	float:right;
+	padding:0 0 5px 15px;
+}
+
+#blog h2{
+	font:22px "Arial Black", Arial, Helvetica, sans-serif;
+	color:#C00;
+	margin:0 58px 10px 60px;
+	border-bottom:1px dashed #333;
+}
+
+#blog h3{
+	font:16px "Arial Black", Arial, Helvetica, sans-serif;
+	color:#C00;
+	margin:0 58px 10px 60px;
+}
+
+#blog p{
+	margin:0 58px 20px 60px;
+	font:15px Georgia, "Times New Roman", Times, serif;
+	line-height:20px;
+	list-style-image:url(img/arrow.gif);
+}
+
+#blog ul,#blog ol{
+	margin:0 58px 20px 40px;
+	font:15px Georgia, "Times New Roman", Times, serif;
+	font-weight:bold;
+	line-height:24px;
+	list-style-type:none;
+}
+		
+#blog ul li{
+	font-weight:normal;
+	padding-left:30px;
+	background:url(img/arrow.gif) no-repeat center left ;
+}
+
+#blog ol li{
+	font-weight:normal;
+	padding-left:0;
+	list-style-type:decimal;
+	list-style-position:inside;
+}
+
+#blog a{
+	font:14px Arial, Helvetica, sans-serif;
+	font-weight:bold;
+}
+
+#blog .bloginfo p{
+	margin:-10px 58px 10px 60px;
+	font:13px Arial, Helvetica, sans-serif;
+	font-weight:bold;
+}
+
+#blog .bloginfo a{
+	font-size:13px;
+}
+
+#blog .blogfoot{
+	margin:-10px 58px 10px 60px;
+	border-top:1px dashed #333;
+	padding:2px 0;
+}
+
+#blog .blogfoot p{
+	margin:0;
+}
+
+#blog .blogfoot a{
+	font-size:13px;
+}
+
+#content{
+	position:relative;
+	top:30px;
+	margin:0;
+	min-height:500px;
+	width:750px;
+}
+
+.menu{
+	font-size:16px;
+	padding:5px 5px 5px 0;
+	margin:0 58px 20px 60px;
+	background-color:#C00;
+}
+
+.menu a{
+	color:#FFF;
+	padding:0 5px;
+}
+
+.menu a:hover{
+	color:#C00;
+	background-color:#FFF;
+	border:0;
+}
+
+.linkbox{
+	border-top:1px dashed #333;
+	border-bottom:1px dashed #333;
+	padding:8px 4px;
+	margin:0 58px 0 60px;
+}
+
+.linkbox a{
+	color:#333;
+	font-size:12px;
+	font-weight:bold;
+	border:1px solid #333;
+	padding:1px 2px;
+	line-height:22px;
+}
+
+.linkbox a:hover{
+	color:#FFF;
+	background-color:#C00;
+	border:1px solid #C00;
+}
+
+.footer{
+	font-size:12px;
+	text-align:right;
+	padding:0 58px 12px 0;
+	margin-bottom:24px;
+}
+
